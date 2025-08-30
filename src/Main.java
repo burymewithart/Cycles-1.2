@@ -11,9 +11,10 @@ public class Main {
             while (total < target) {
                 month++;
                 total += salary;
+                System.out.println("Месяц " + month + ", сумма накоплений равна " + total + " рублей");
             }
-            System.out.println("Месяц " + month + ", сумма накоплений равна " + total + " рублей");
         }
+
         System.out.println("Задача 2");
 
         int i = 1;
@@ -23,12 +24,10 @@ public class Main {
         }
         System.out.println();
 
-        int b = 10;
-        while (b >= 1) {
+        for (int b = 10; b >= 1; b--) {
             System.out.print(b + " ");
-            b--;
         }
-
+        System.out.println();
         {
             System.out.println("Задача 3");
             int y = 12_000_000;
